@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of String</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // create string using literal
+        var str1 = "Hello";
+        var str2 = "How are you?";
+        var str5 = "...";
+        var str6 = "We are learning javascript,Javascript is a wonderfull scripting language.";
+
+        document.writeln(str1+" " +str2);
+
+
+
+         // create string using new keyword
+         var str3 = new String("I am fine!");
+
+         document.writeln("<br>"+ str3);
+
+
+
+         //charAt() string Method
+         var str4 = "How are you?";
+
+         document.writeln("<br>character at 5th position : "+ str4.charAt(5));
+         document.writeln("<br>character code at 5th position : "+ str4.charCodeAt(5));// ASCII  Code
+
+
+
+
+
+
+         // concat() stirng method
+         document.writeln("<br>Concanated string is : "+ str1.concat(str2,str5));
+
+
+
+        // indeof() string method
+        document.writeln("<br><br>Index of 'r' in str2 is : "+ str2.indexOf('are'));
+
+
+
+
+
+        //lastindexOf()string method
+         document.writeln("<br><br>last Index of 'o' in str2 is : "+ str2.lastIndexOf('o'));
+
+
+
+
+         //search() string method 
+         document.writeln("<br><br>check if 'javascript' exits in str6 : " +str6.search("javascript"));
+
+         document.writeln("<br><br>check if 'javascript' exits in str6 : " +str6.search(/Javascript/i));// javascript is case sensetive
+
+
+
+
+         //match() string method
+          document.writeln("<br><br>check if 'java' exits in str6 : " +str6.match("java"));
+
+         document.writeln("<br><br>check if 'Language' exits in str6 : " +str6.match("Language"));
+
+         document.writeln("<br><br>check if 'Language' exits in str6 : " +str6.match(/Language/i)); // ignore case sensitivity
+
+
+         
+         
+
+    </script>
+</body>
+</html>

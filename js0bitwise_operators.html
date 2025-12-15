@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of Bitwise operator</title>
+</head>
+<body>
+
+    <!-- /* 
+                AND operations in binary
+                0 & 0 = 0
+                0 & 1 = 0
+                1 & 0 = 0
+                1 & 1 = 1
+
+
+                OR Operators in binary
+
+                0 | 0 = 0
+                0 | 1 = 1
+                1 | 0 = 1
+                1 | 1 = 1
+
+
+
+                 NOT Operators in binary
+
+                 ~0 = 1
+                 ~1 = 0
+                  
+                 
+                XOR Operators in binary
+
+                0 ^ 0 = 0
+                0 ^ 1 = 1
+                1 ^ 0 = 1
+                1 ^ 1 = 0
+
+
+                x = 5 = 0101(binary)
+
+                x = (2^3) +(2^2)+(2^1) +(2^0)
+                x = 8 + 4 + 2 + 1
+
+
+                x = 0000 = 0
+                x = 0001 = 1
+                x = 0010 = 2
+                x = 0100 = 3
+                x = 1000 = 4
+                x = 0101 = 5
+                x = 0110 = 6
+                x = 0111 = 7
+                x = 1000 = 8
+                x = 1001 = 9
+
+
+                x = 5 = 0101
+                x = 9 = 1001
+              (x & y) = 0001 = 1;   and operation
+
+                x = 5 = 0101
+                x = 9 = 1001
+              (x | y) = 1101 = 13;   or operation
+
+
+        
+    */
+-->
+
+<script type="text/javascript">
+
+    var x = 5;
+    var y = 9;
+    var z = 2;
+
+    document.write("<h3>bitwise operator.</h3>"); 
+
+    document.write("bitwise x & y:" + (x & y));       
+    document.write("<br>");
+            /*  x = 5 = 0101
+                x = 9 = 1001
+              (x & y) = 0001 = 1;   and operation */
+
+    document.write("bitwise x | y:" + (x | y));
+    document.write("<br>");
+           /*    x = 5 = 0101
+                 x = 9 = 1001
+              (x | y) = 1101 = 13;   or operation */
+
+    document.write("bitwise x & y:" + (x ^ y ));
+    document.write("<br>");
+           /*    x = 5 = 0101
+                 x = 9 = 1001
+              (x | y) = 1101 = 13;   or operation */
+    document.write("bitwise ~ y:" + (~ y ));
+    document.write("<br>");
+
+    
+    document.write("bitwise  left shift x << z:" + (x << z )); // left shift
+    document.write("<br>");
+    
+    /* left ahift: x*(2^y)
+                   5*(2^2)
+
+              */
+
+    document.write("bitwise right shift x >> z:" + (x >> z));
+    document.write("<br>");
+
+    /* (0101 => 0010 => 0001) */
+    
+    
+    document.write("bitwise right sift with zeor x >>> z:" + (x >>> z ));
+    document.write("<br>");
+    
+                                                     
+</script>
+
+</body>
+</html>

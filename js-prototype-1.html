@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of prototype()</title>
+</head>
+<body>
+    <script type="text/javascript">
+        function  Employee(firstname,lastname) {
+            this.firstname = firstname;
+            this.lastname = lastname;
+        }
+        Employee.prototype.fullName = function(){
+            return this.firstname +" " + this.lastname;
+        }
+
+        var emp1 = new Employee("Rhul","Bose")
+        var emp2 = new Employee("Nitin","Kumar");
+
+        document.writeln(emp1.fullName());
+    </script>
+</body>
+</html>

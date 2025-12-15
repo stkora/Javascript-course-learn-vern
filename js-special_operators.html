@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of special operators</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var x = true;
+        var y = false;
+
+        var person = {
+            fistname :"Rajib",
+            lastname : "Soren",
+            age : 23,
+            eyecolor : "brown"
+ 
+        };
+        class abc{
+             // new operators
+        }
+
+        document.write("<h3>Special Operators<h/3>");
+
+        /* 
+        if (condition) {
+            execute if condition is true
+        }
+        else {
+            execute if condition is false
+            }
+        */
+       var z = x ? 2 : 4; // special operators var x = true;
+       document.write("<br>");
+       document.write("value of z :" + z);
+
+       var z = y ? 2 : 4; // special operators var y = false;
+       document.write("<br>");
+       document.write("value of z :" + z);
+
+
+
+        //   comma(,) ooperators
+        let a = (1,3,2);
+        document.write("<br>");
+        document.write("Value of a :" + a);
+
+
+
+        // delete operators
+        document.write("<br>");
+        delete person.lastname;
+        document.write("Deleted last name from  the person :" + person.lastname);
+
+
+
+        // In Operators  
+        var z = 'age' in person ? true : false; // special operators var x = true;
+       document.write("<br>");
+       document.write("if 'age exists in the 'person' :" + z);
+
+
+
+
+       // instantof operators 
+       document.write("<br>");
+       document.write("if person is a instance of  string prototype:" + ( person instanceof(prototype)));
+
+
+
+
+       // 'new' operators
+       var b = new abc();
+
+
+
+
+       // typeof operators
+       document.write("<br>");
+       document.write("Type of x is :" + (typeof x));
+
+
+
+
+       // void  operators 
+       document.write("<br>");
+       javascript : void func(); 
+
+
+
+
+    </script>
+
+    <!-- void operators-->
+     <a href="javascript: void(0)">Hello</a>
+    
+</body>
+</html>

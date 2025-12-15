@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of for in loop</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        //  example of for in loop
+
+        document.write("<h3>Example of for in loop</h3>");
+        var temp = "";
+
+        var person =  {
+            firstname: "Rajib",
+            lastname: "Soren",
+            age: 2
+
+        }
+        for (var value in person) {
+            temp = temp + person[value] + " ";
+            // document.write(person[value]);
+        }
+         document.write(temp);
+
+
+
+
+
+        
+        //  Example of for of loop
+        
+         document.write("<h3>Example of for of loop with arry</h3>");
+
+         var alphabetS = ["A","B","C","D"];
+
+        
+                /* for off loop */
+        for( value of alphabetS) {
+            document.writeln(value);
+         }
+         document.writeln("<br>");
+
+
+            //    only for loop
+         for (let i = 0; i < alphabetS.length- 1; i++) {
+            document.writeln(alphabetS[i]);
+         }
+
+
+     document.write("<h3>Example of for of loop with string</h3>");
+     var s = "LeaernVern";
+     for(value of s) {
+        document.writeln(value + "<br>");
+     }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+1   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of string method-2</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        str1 = "This is learnEarn";
+        str2 = "This is HTML, HTML is must to leran web Desingning.";
+        str3 = "THIS STRING IS IN CAP.";
+        str4 = "THIS STRING IS TOLOCALELOWERCASE";
+        str5 = new String("This string is define using object");
+        str6 = "      This is a string without space        ";
+
+
+
+        //replace() string methods
+        document.writeln("InCorrect string is : "+str1); // incorrect ststement
+        document.writeln("<br><br>Correct string is : "+str1.replace("Earn","Vern")); // correct ststement
+
+        document.writeln("<br><br>Replace html : "+str2.replace("HTML","CSS")); // correct ststement
+
+
+
+
+        //substr() string method
+        document.writeln("<br><br>New generated string is : "+str2.substr());
+
+        document.writeln("<br><br>New generated string is : "+str2.substr(14));
+        
+        document.writeln("<br><br>New generated string is : "+str2.substr(14,10));
+
+
+
+
+        //subtring() string method
+        document.writeln("<br><br>New generated substring is : "+str2.substring());
+
+        document.writeln("<br><br>New generated substring is : "+str2.substring(10));
+
+        document.writeln("<br><br>New generated substring is : "+str2.substring(14,20));
+
+
+
+
+
+
+
+        //slice() string method
+        document.writeln("<br><br>Slice string : "+str2.slice());
+
+        document.writeln("<br><br>Slice string : "+str2.slice(14));
+
+        document.writeln("<br><br>Slice string : "+str2.slice(14,24));
+
+        document.writeln("<br><br>Slice string : "+str2.slice(-14));
+
+        document.writeln("<br><br>Slice string : "+str2.slice(-14,-5));
+
+
+
+
+
+        //toLowercaes() string method
+        document.writeln("<br><br>Lower case string :"+str3.toLowerCase());
+
+
+
+        //toLocaleLowerCase() string method
+        document.writeln("<br><br>tolocaleLower case string :"+str3.toLocaleLowerCase());
+
+
+
+        //toLocaleUpperCase() string method
+        document.writeln("<br><br>toLocaleUpper case string :"+str4.toLocaleUpperCase());
+
+
+
+        //tostring() method
+        document.writeln("<br><br>Using toString() on a string : " +str1.toString());
+
+
+        // valeOf() method 
+        document.writeln("<br><br>The value of str5 using valueOf() : "+str5.valueOf());
+
+
+
+        //split() method
+        document.writeln("<br><br> str2 after applying split() :"+str2.split(" ")); // comma 
+
+
+
+        //trim() method
+        document.writeln("<br><br>str6 after applying trim() :" +str6.trim());
+
+
+
+
+    </script>
+</body>
+</html>

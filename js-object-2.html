@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of object method</title>
+</head>
+<body>
+    <script type="text/javascript">
+        //creating an object using object method
+          document.writeln("<h3> Creating method in object</h3>");
+
+        function employee(id, name,salary) {
+            this.id = id;
+            this.name = name;
+            this.salary = salary;
+
+            this.updetesalary = updetesalary;
+            function updetesalary(newSalary) {
+
+                this.salary = newSalary;
+            }
+        }
+        var e = new employee(2,"Pratik patel",40000);
+
+        document.writeln("<br>salary of "+ e.name + " is :"+e.salary);
+
+        e.updetesalary(50000);
+        document.writeln("<br>updated salary of "+ e.name + " is :"+e.salary);
+    </script>
+            
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of bind()-1</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var website = {
+            name : "learnVern",
+            getName: function() {
+                return this.name;
+            }
+
+        }
+         var website2 = {  
+            name : "Google",
+            getName: function() {
+                return this.name;
+            }
+
+        }
+        var unboundGetName = website.getName;
+        var boundGetName = unboundGetName.bind(website2);
+
+
+        document.write(website.getName());
+        document.writeln("<br>");
+        document.write(boundGetName() );
+
+
+    </script>
+    
+</body>
+</html>

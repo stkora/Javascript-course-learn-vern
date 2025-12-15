@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Array Method-4</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // of() array Method
+        document.writeln("Array generated using of() : "+Array.of(1,5,8,9,4));
+
+        console.log(Array.of(1,"Hello",8,9,4));
+
+
+
+
+        // push() method of Array
+        document.writeln("<br>");
+        var arr1 =[5,9,4];
+
+        arr1.push(6)
+        document.writeln("Add 6 using push() Method : " +arr1+"<br>");// adding 6 -in  array
+
+        arr1.push(3)
+        document.writeln("Add 3 using push() Method : " +arr1+"<br>");// adding 3 -in  array
+
+    
+
+
+        // pop() method od Array
+        arr1.pop();
+        document.writeln("Removing an element using pop() Method : " +arr1+"<br>");// removing 3 -from  array
+        document.writeln("Removing an element using pop() Method : " +arr1.pop()+"<br>");// removing 3 -from  array (another method)
+
+
+
+
+         // reverse() method of Array
+        document.writeln("Reverse an element using reverse() Method : " +arr1.reverse()+"<br>");
+
+
+
+
+
+         // reduce() method of Array
+         var arr2 = [4,9,5,1];
+
+         var a =arr2.reduce(function(accumulator,currentValue) {
+            return  accumulator + currentValue;
+         });
+         document.writeln("Result After Reduce() : "+a); // addin all the value
+
+
+
+
+
+        // some() method of Array
+         var arr3 = [51,86,63,20];
+
+         function test(arguments) {
+            return arguments > 50;
+         }
+
+         var result =arr3.some(test);
+         document.writeln("<br> Does Array arr3 has all vales > 50 ?" +result);// some value >50.
+
+
+
+
+
+
+         // shift() method of Array
+         document.writeln("<br>Removing the very first element from arr3 : " +arr3.shift());
+
+
+
+
+
+         // slice() method of Array
+         var arr4 = [4,6,8,2,1,3,5,7,9];
+
+         var slicedArray = arr4.slice(4,5);
+
+         document.writeln("<br><br>Slice Array : " +slicedArray);// removing element from 0 to 3
+
+
+
+     
+    </script>
+      
+</body>
+</html>

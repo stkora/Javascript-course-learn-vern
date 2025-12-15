@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of switch Statement</title>
+</head>
+<body>
+          <!-- Example of students grade -->
+    <script type="text/javascript">
+        var grade = 'A';
+
+        document.write("<h3>Example of switch statement</h3>");
+
+        switch(grade) {
+            case 'A':
+                document.write("Students has secured  A " );
+                break;
+
+            case 'B':
+                document.write("Students has secured  B " );
+                break;
+            default:
+                 document.write("Students has not secured  any grade  " );
+
+        }
+
+
+
+
+         
+              // Example of days //
+
+        document.write("<h3>Example of switch Statementfor Days</h3>");
+        document.write("<br>");
+
+        document.write(new Date().getDay());  // for  current day only value like- 
+        
+        document.write("<br>");
+            switch(new Date().getDay()) {
+            case 1:
+                document.write("Its Monday");
+                break;
+
+            case 2:
+                document.write("Its Tuesday");
+                break;
+
+            case 3:
+                document.write("Its Wenesday");
+                break;
+
+            case 4:
+                document.write("Its Thusday");
+                break;
+
+            case 5:
+                document.write("Its Firday");
+                break;
+            
+            case 6:
+                document.write("Its Satarday");
+                break;
+            
+            case 7:
+                document.write("Its Sunday");
+                break;
+            default:
+                document.write("Incorrect input");
+
+            
+        }
+
+
+
+
+
+        //   Example of on or off system
+
+        var x = 0;
+
+         document.write("<h3>Example on or off statement</h3>");
+
+        switch(x) {
+            case 0:
+                document.write("ON" );
+                break;
+
+            case 1:
+                document.write("OFF" );
+                break;
+
+            default:
+                 document.write("Incorrect Input " );
+
+        }
+
+
+
+    </script>
+</body>
+</html>

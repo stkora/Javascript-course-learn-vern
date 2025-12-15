@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of super()</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        //parent class
+        class CompanyName {
+            constructor() {
+                this.CompanyName = "LearnVern";
+            }
+        }
+        //child class
+        class Employee extends CompanyName{
+            constructor(id,name) {
+                super();
+                this.id = id;
+                this.name = name;
+                
+            }
+        }
+        var emp = new  Employee(100,"Amit");
+        document.writeln(emp.id +" "+emp.name+" " +emp.CompanyName);
+    </script>
+</body>
+</html>

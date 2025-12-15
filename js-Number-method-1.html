@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Number</title>
+    <style >
+      
+    </style>
+</head>
+<body>
+    <script type="text/javascript">
+
+        //Initialize number in javascript
+        var x = 2;
+        var y = 2.785;
+        var z = 45e2;
+        var a = new Number(16);
+
+        document.writeln("<h3>Javascript constant<h/3>");
+        document.writeln("<h4>MIN_VALUE :<h/4>"+Number.MIN_VALUE);// min value => 5e-324
+        document.writeln("<h4>MAX_VALUE :<h/4>"+Number.MAX_VALUE +"<br>");// maximum value in javascript
+        document.writeln("<h4>POSITIVE_INFINITE :<h/4>"+Number.POSITIVE_INFINITY+"<br>");// positive infinite
+        document.writeln("<h4>NEGATIVE_INFINITE :<h/4>"+Number.NEGATIVE_INFINITY+"<br>");// negative infinite
+        document.writeln("<h4>NaN:<h/4>"+Number.NaN+"<br>"); // NaN = > not a number
+        
+        document.writeln("To check'g' is a number : "+Number.isNaN('g')+"<br>");
+        document.writeln("To check'2' is a number : "+Number.isNaN('2')+"<br>");
+
+        document.writeln("To check '' a number : "+isNaN()+"<br>");    
+        document.writeln("To check'g' a number : "+isNaN('g')+"<br>");
+        
+    </script>
+</body>
+</html>

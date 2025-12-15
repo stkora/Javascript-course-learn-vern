@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example logical Operators</title>
+</head>
+<body>
+    <script type="text/javascript">
+      /*  AND operations in binary
+                0 && 0 = 0  => false
+                0 && 1 = 0  => false
+                1 && 0 = 0  => false
+                1 & &1 = 1  => true
+
+
+                OR Operators in binary
+
+                0 || 0 = 0 => false
+                0 || 1 = 1 => true
+                1 || 0 = 1 => true
+                1 || 1 = 1 => true
+
+
+
+                 NOT Operators in binary
+
+                 !0 = 1
+                 !1 = 0 */
+
+    var x = true;
+    var y = false;
+
+    document.write("<h3>Logical operator.</h3>"); 
+    if(x && x) {
+        document.write("Statement is true."); // logical AND
+    }
+    document.write("<br>");
+    if(x || y) {
+        document.write("Statement is true."); //    logical OR
+    }
+    document.write("<br>");
+    if( ! y) {
+        document.write("Statement is true."); //    logical not 
+    }
+
+  </script>
+
+</body>
+</html>

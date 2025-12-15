@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of DOM -4</title>
+</head>
+<body bgcolor="cyan">
+    <script type="text/javascript">
+        function showElements() {
+            var x = document.getElementsByName("gender");
+            alert("Total gender are available" +x.length);
+            alert("Values are :" +x[0].innerText);
+        }
+
+    </script>
+
+    <form action="">
+        Male : <input type="radio" name="gender" value="Male"><br>
+        Female : <input type="radio" name="gender" value="Female">
+        <br>
+        <input type="radio" value="Show Data" onclick="showElements()">
+    </form>
+</body>
+</html>

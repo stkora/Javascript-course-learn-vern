@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation-1</title>
+    <style type="text/css">
+        h3 {
+            text-align: center;
+            
+            }
+        #errorTelephone {
+                color:red;
+                font-size: 12px;
+        }
+        
+    </style>
+</head>
+<body bgcolor="cyan">
+    <script type="text/javascript">
+        function validateForm(){
+           var telephone = document.myForm.telephone.value; 
+           if(isNaN(telephone)) {
+            document.getElementById("errorTelephone").innerText = "Enter telephone number is not correct."
+            return false;
+           }else {
+            return true;
+           }
+
+        }
+
+    </script>
+
+    <h3>Registration Form</h3>
+    <form name="myForm" method="post" onsubmit="return validateForm()" action="">
+        Telephone no: <input type="text" name="telephone"><span id="errorTelephone"</span>
+        <br><br>
+       <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

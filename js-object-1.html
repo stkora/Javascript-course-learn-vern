@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exmple of object-1</title>
+</head>
+<body>
+    <script type="text/javascript">
+        document.writeln("<h3> Creating object in Javascript</h3>");
+       
+        // Creating object in Javascript using object literals
+        document.writeln("<h4> Creating object using object literals</h4>");
+        
+        var person = {
+            FirstName : "Rajib",
+            LastName : "Soren",
+            age : 21,
+            eyecolor : "brown",
+        };
+        document.writeln("object details are :"+person.FirstName +" "+person.LastName +" "+person.age+"<br>");
+         
+        
+
+        
+        // Creating an object in Javascript using new keyword (instance of an object).
+        document.writeln("<h4> Creating object using object using new keyword (instance of an object).</h4>");
+        
+        var emp = new Object();
+        emp.id = 1;
+        emp.name = "Shyam kumar";
+        emp.salary = 20000;
+        document.writeln("object details of emp object are :"+"");
+        for(value in emp) {
+            document.writeln(emp[value]);
+        }
+
+
+
+
+
+        //creating an object using object constructure
+          document.writeln("<h4> Creating object using object constructure </h4>");
+
+        function employee(id, name,salary) {
+            this.id = id;
+            this.name = name;
+            this.salary = salary;
+        }
+        var e = new employee(2,"Pratik patel",40000);
+
+        document.writeln("object details of emp object are :");
+        for(value in e) {
+            document.writeln(e[value]);
+        }
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

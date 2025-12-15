@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=E">
+    <title>Example of Array Method -2</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        //  Array fill() Method
+        var laguages = ["html","java","c"];
+
+        var result1 = laguages.fill("Javascript");
+        document.writeln("Array after applying fill() :" + result1+"<br>");
+
+        var result2 =laguages.fill("CSS",0,1);
+        document.writeln("Array after perfoming fill() on the first position : " + result2);
+
+
+
+
+        //  Array from() Method
+        var fromArray = Array.from("Hello");
+        document.writeln("<br>Array After applying from() : " +fromArray);
+
+        var func = function() {
+            document.writeln(Array.from(arguments));
+        }
+        document.writeln("<br>Array After applying from() : "+ func("HTML","CSS","Java"));
+
+
+
+
+
+    </script>
+</body>
+</html>

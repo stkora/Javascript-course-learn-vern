@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of global variable using window object</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+        var temp = "This is temp variable."
+
+        function abc() {
+            var y = "This is a 'y' variable."
+            // var x = "This is a variable.";
+            window.value = "This is a variable.";
+            document.write(window.value);
+            alert(window.temp);
+
+        }
+        abc();
+        def();
+
+        
+         document.write("<br>");
+         document.write(window.value);
+
+         function def() {
+            document.write("<br>");
+            document.write(window.value);
+         }
+
+    </script>
+</body>
+</html>

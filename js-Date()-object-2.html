@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of date method-2</title>
+</head>
+<body>
+    <script type="text/javascript">
+        
+        //using Date() method
+        var d1 = new Date();
+
+        var day ="";
+
+        switch(d1.getDay()) {
+            case 0:
+                day ="Sunday";
+                break;
+            case 1: 
+                day = "Monday";
+                break;
+            case 2: 
+                day = "Tuesday";
+                break;
+            case 3: 
+                day = "Wednesday"; 
+                break;
+            case 4: 
+                day = "Thursday"; 
+                break;
+            case 5: 
+                day = "Friday";
+                break;
+            case 6: 
+                day = "Saturday";
+                break;
+            default:
+                day = "Unknown Day"; 
+                break;
+        }
+        document.writeln("Today's Date is : "+d1.getDate()+"<br>");   // date
+        document.writeln("Today's Day index is : "+d1.getDay()+"<br>");  // day index
+        document.writeln("Today's Day is : "+day+"<br>"); //  day name
+        document.writeln("Today's month index is : "+d1.getMonth()+"<br>");//  month index
+        document.writeln("Today's year is : "+d1.getFullYear()+"<br>");//  full years
+        document.writeln("Today's minutes is : "+d1.getMinutes()+"<br>");//   minutes 
+        document.writeln("Today's second is : "+d1.getSeconds()+"<br>");//  second
+        document.writeln("Today's mili seconds is : "+d1.getMilliseconds()+"<br>");//  mili second
+        document.writeln("Todays date is :" +d1.toDateString()+"<br>");
+        document.writeln("Todays date is :" +d1.toString()+"<br>");
+        document.writeln("Todays date is :" +d1.toTimeString()+"<br>");
+
+    </script>
+    
+</body>
+</html>

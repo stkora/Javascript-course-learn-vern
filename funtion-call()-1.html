@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of functioncall()</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+    function emp(id, name) {
+        this.id = id;
+        this.name = name;
+    }
+    function parmanentEmp(id, name) {
+        emp.call(this,id, name);
+    }
+    function TemporaryEmp(id, name) {
+        emp.call(this,id, name);
+    }
+    // document.writeln(new parmanentEmp(1,"Rajib").id);    // for parmanentEmp
+    // document.writeln(new parmanentEmp(1,"Rajib").name);
+
+
+    var pEmp = new parmanentEmp(1,"Rajib soren");
+    var tEmp = new TemporaryEmp(2,"juyel  soren"); /*
+                                                     parmanent employ 
+                                                     temporary employ */
+                                                                                                            
+    document.writeln(pEmp.id +" "  + pEmp.name);
+    document.writeln("<br>");
+    document.writeln(tEmp.id +" " + tEmp.name);
+
+
+
+
+    </script>
+</body>
+</html>

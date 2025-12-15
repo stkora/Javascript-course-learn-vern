@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Of apply()-1</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var arr = [6,8,4,3];
+
+        var max = Math.max.apply(null,arr);
+        var min = Math.min.apply(null,arr);
+
+        document.writeln("<h3>Example of maximum and minimum number using apply</h3>");
+        document.writeln("<br>");
+
+        document.writeln("array values are :");
+
+        for (value of arr ) {
+            document.writeln(value);
+        }
+
+         document.writeln("<h3>maximum number is : </h3>" + max);
+         document.writeln("<br>");
+         document.writeln("<h3>minimum number is : </h3>" + min);
+
+
+    </script>
+</body>
+</html>

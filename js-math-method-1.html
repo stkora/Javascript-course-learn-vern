@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of math method-1</title>
+    <style type="text/css">
+        h3 {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <script type="text/javascript">
+
+        document.writeln("<h3>Math methods</h3>");
+        document.writeln("");
+        var num1 = -4;
+
+        function randomNumber(){
+            return Math.random()*1000;
+
+        }
+
+        // math abs() method
+        document.writeln("<br>abs() of " +num1+":"+Math.abs(num1));
+        document.writeln("<br>abs() of " +4+":"+Math.abs(4));
+        document.writeln("<br>abs() of []" +":"+Math.abs([]));
+        document.writeln("<br>abs() of[2,7] " +":"+Math.abs([2,7])); //NaN= not a number
+        document.writeln("<br>abs() of " +null+":"+Math.abs(null));
+        document.writeln("<br>abs() of empty " +":"+Math.abs());
+
+
+
+
+        //Math ceil() method
+        document.writeln("<br><br>ceil of 4.2 : "+Math.ceil(4.2));
+        document.writeln("<br>ceil of 7.6 : "+Math.ceil(7.6));
+        document.writeln("<br>ceil of -4.2 : "+Math.ceil(-4.2));
+
+
+
+        //math exp() method
+        document.writeln("<br>exp of 1 : "+Math.exp(1));// e = 2.718
+        document.writeln("<br>exp of 2 : "+Math.exp(2));
+
+
+
+        //math floor() method
+        document.writeln("<br><br>floor of 7.2 : "+Math.floor(7.2));
+        document.writeln("<br>floor of 7.2 : "+Math.floor(-7.2));
+
+
+
+        //math log() method
+        document.writeln("<br><br>log of 1 : "+Math.log(1));
+        document.writeln("<br>log of 0 : "+Math.log(0));
+        document.writeln("<br>log of 10 : "+Math.log(10));
+
+
+
+        //math max() method
+        document.writeln("<br><br>Maximum number from 7,6,8,1,9,2 : "+Math.max(7,6,8,1,9,2));
+        document.writeln("<br>Minimum number from 7,6,8,1,9,2 : "+Math.min(7,6,8,1,9,2));
+
+
+
+
+        //math pow(base,exponent) method
+        document.writeln("<br><br>2  to the power of 3 is : "+Math.pow(2,3)); // power method
+        document.writeln("<br>5 to the power of 1.2 is : "+Math.pow(5,1.2)); // power method
+
+
+
+
+
+        //math random() method
+        document.writeln("<br><br>Random number is : "+Math.random()); // random number
+        document.writeln("<br>Random number is : "+Math.random(1,500)); // random number
+        document.writeln("<br>Random number is : "+ randomNumber()); // random number
+        document.writeln("<br>Random number is : "+Math.floor(randomNumber())); // random number
+        
+
+        //round method(7.2 = 7 < 7.5 < 7.7 = 8)
+        document.writeln("<br><br>round() value7.2 : " +Math.round(7.2));
+        document.writeln("<br>round() value7.7 : " +Math.round(7.7));
+        document.writeln("<br>round() value-7.2 : " +Math.round(-7.2));
+
+
+        
+        //sign() method
+        document.writeln("<br><br>sign() value of 5 : "+ Math.sign(5)); // if the number is positive :answer =>1
+        document.writeln("<br>sign() value of -5 : "+ Math.sign(-5));  // if the number is negative: answer =>-1
+        document.writeln("<br>sign() value of 0 : "+ Math.sign(0)); // if the number is zero :answer => 0
+
+
+
+        //sqrt() method
+        document.writeln("<br><br>sqrt() value of 4 :"+Math.sqrt(4));
+        document.writeln("<br>sqrt() value of 9 :"+Math.sqrt(9));
+        document.writeln("<br>sqrt() value of 4 :"+Math.sqrt(1.8452));
+
+
+
+
+        //cbrt()  method
+        document.writeln("<br><br>cbrt() vlue of 8 : "+Math.cbrt(8));
+        document.writeln("<br>cbrt() vlue of 8 : "+Math.cbrt(1.8668));
+
+
+
+
+
+        //trunc() method 
+        document.writeln("<br><br>trunc() value of 8.65 is :"+Math.trunc(8.65));
+        document.writeln("<br><br>trunc() value of 0.1456 is :"+Math.trunc(0.1456));
+        
+
+
+    </script>
+</body>
+</html>

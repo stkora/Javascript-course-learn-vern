@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of class-2</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // object method
+        var object1 = class {
+            constructor(id,name) {
+                this.id = id;
+                this.name = name;
+
+            }
+        };
+        document.writeln(object1.name+"<br>");
+
+
+
+        // object- method  using pervious code(js-class-method-1.html)
+
+        var emp =  class {
+            constructor(id,name) {
+                this.id = id;
+                this.name = name;
+            }
+            details() {
+                document.writeln(this.id+" "+this.name+"<br>");
+            }
+            
+
+        }
+
+        var object1 = new emp(1,"ABC");
+        object1.details();
+
+        var object2 = new emp(2,"EFG");
+        object2.details();
+
+
+        // re-declaration
+
+        var emp =  class {
+            constructor(id,name) {
+                this.id = id;
+                this.name = name;
+            }
+            details() {
+                document.writeln(this.id+" "+this.name+"<br>");
+            }
+
+        }
+
+        var object1 = new emp(3,"BFG");
+        object1.details();
+
+        var object2 = new emp(4,"GHT");
+        object2.details();
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation-1</title>
+    <style type="text/css">
+        h3 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body bgcolor="cyan">
+    <script type="text/javascript">
+        function validateForm(){
+            var password = document.myForm.password.value;
+            var confirmPassword = document.myForm.confirmPassword.value;
+
+            if(password == confirmPassword) {
+                return true;
+            }else {
+                alert("Password dose't match");
+            }
+   
+        }
+
+    </script>
+
+    <h3>Registration Form</h3>
+    <form name="myForm" method="post" onsubmit="return validateForm()" action="">
+       password: <input type="password" value="password" ><br><br>
+       Confirm password:<input type="password" name="confirn password">
+       <br><br>
+       <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

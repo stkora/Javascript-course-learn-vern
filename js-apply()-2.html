@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Of apply()-2</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var arr1 = [1,2,3,4];
+        var arr2 = [5,6,7,8];
+
+
+        document.writeln("<h3>Example of join two arrarys using apply method</h3>");
+        document.writeln("<br>");
+
+        document.writeln("First array value are:");
+
+        for (value of arr1 ) {
+            document.writeln(value);
+        }
+         document.writeln("<br>");
+
+        document.writeln("Second  array value are:");
+
+        for (value of arr2 ) {
+            document.writeln(value);
+        }
+         document.writeln("<br>");
+        arr1.push.apply(arr1,arr2);
+
+        document.writeln("Concanated array is :" + arr1);
+
+
+    </script>
+</body>
+</html>

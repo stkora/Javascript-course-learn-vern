@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Method 3</title>
+</head>
+<body>
+    <script type="text/javascript">
+
+         // includes() array Method
+         var arr1 = ["C","C++","Java","HTML","Java"];
+         var arr2 = [50,45,40,30,15];
+
+         document.writeln(" To check if Array has value 'Java ' using include() :" +arr1.includes("Java"));
+
+
+
+         // indexOf() array Method
+         document.writeln("<br>");
+
+         document.writeln(" To check if Array has value 'Java ' using indexof() :" +arr1.indexOf("Java")+"<br>");
+         document.writeln(" To check if Array has value 'Java ' using indexof()after 3rd position :" +arr1.indexOf("Java",3));
+         document.writeln(" To check if Array has value 'Angular ' using indexof() :" +arr1.indexOf("Angular",3));
+
+
+
+
+         //code for isArray() Method
+         document.writeln("<br>");
+
+         document.writeln(" To check if the passed values are an Array using isArray() :" +Array.isArray(1,4,7,8)+"<br>");
+         document.writeln("To check if arr1 is an Array or not :"+Array.isArray(arr1));
+
+
+
+
+
+          //code for join() array Method
+         document.writeln("<br>");
+
+         document.writeln("arr1 after join() : "+arr1.join("/"));
+
+
+
+
+
+          //code for join() array Method
+         document.writeln("<br>");
+
+         var keyArray =arr1.keys();
+
+        document.writeln("To check elements in keyArray Array :"+keyArray+"<br>");
+         document.writeln("values in keyArray is : <br>");
+        for(k of keyArray) {
+            document.writeln(k+"<br>");
+    
+        }
+        
+
+
+
+         //code for join() array Method
+         document.writeln("<br>");
+
+         document.writeln(" To check if Array has value 'Java ' using lastindexof()after 3rd position :" +arr1.lastIndexOf("Java"));
+
+
+
+
+
+         //code for map() array Method
+         document.writeln("<br>");
+
+         var mapArray =arr2.map(x =>x/5);
+
+         document.writeln("arr2 after performing map() : " + mapArray)
+
+
+ 
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of freeze method</title>
+</head>
+<body>
+    <script type="text/javascript">
+        const object1 = {
+            age: 23,
+        }
+        const object2 = Object.freeze(object1); // Object.freeze() method
+        object2.age = 32;
+        console.log(object2);
+
+        console.log(Object.isFrozen(object2));  // Object.isFrozen() method
+    </script>
+</body>
+</html>

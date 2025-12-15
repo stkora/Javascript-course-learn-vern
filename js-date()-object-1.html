@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example date()</title>
+</head>
+<body>  
+    <script type="text/javascript">
+
+        // using Date() 
+        var d = new Date();
+
+        document.writeln("Todays date is :" +d);
+
+
+
+        //using Date("year,month,day, hours,minutes,seconds,milisecond");
+        var d2 = new Date(2025,7,31,7,24,25,50);
+
+        document.writeln("<br><br>Date :"+d2);
+
+
+
+        //using Date() string formate
+        var d3 = new Date("September 31,2025,7:30:35" );
+
+        document.writeln("<br><br>Date :" +d3);
+
+
+
+        //using Date(miliseconds) ; UTC => Univarsal Time coordinated
+        var d4 = new Date(0);
+
+        document.writeln("<br><br>Date :"+d4);
+    </script>
+</body>
+</html>
